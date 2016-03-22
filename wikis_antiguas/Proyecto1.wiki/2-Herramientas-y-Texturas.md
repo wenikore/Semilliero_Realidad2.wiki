@@ -4,7 +4,7 @@ En esta wiki se explicaran todas las herramientas que se usaron para modificar l
 
 Esta herramienta se encuentra en la barra de herramientas o puede ser activada presionando la tecla "S".
 
-![Snaptoogles](Fotos\SnapToogles.png)
+![Snaptoogles](/Fotos/SnapToogles.png)
 
 Sirve para crear un objeto desde los vertices, pivotes, puntos de la grilla, ejes o segmentos, caras, etc.
 
