@@ -1,0 +1,1 @@
+Esta Wiki contiene la explicación de la creación de cada objeto modelado en 3ds MAX.
